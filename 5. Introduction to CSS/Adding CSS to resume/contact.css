@@ -1,0 +1,71 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+  padding: 40px;
+  margin: 0;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+/* Intro Text */
+p {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+/* Contact Info */
+ul {
+  max-width: 600px;
+  margin: 0 auto;
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  background: #e2e8f0;
+  margin-bottom: 15px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+}
+
+strong {
+  color: #1e3a8a;
+}
+
+/* Links */
+a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Back Link */
+a[href$="index.html"] {
+  display: block;
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 15px;
+  font-size: 0.9rem;
+  color: #6b7280;
+  border-top: 1px solid #d1d5db;
+}

@@ -1,0 +1,55 @@
+body {
+  font-family: 'Verdana', sans-serif;
+  background-color: #f9fafb;
+  color: #2c3e50;
+  padding: 40px;
+  margin: 0;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1e40af;
+  margin-bottom: 30px;
+}
+
+/* Hobbies List */
+ul {
+  max-width: 600px;
+  margin: 0 auto;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+li {
+  background-color: #e0e7ff;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+/* Back Link */
+a {
+  display: block;
+  text-align: center;
+  margin-top: 30px;
+  font-weight: bold;
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 10px;
+  font-size: 0.9rem;
+  color: #666;
+  border-top: 1px solid #ccc;
+}
